@@ -10,15 +10,6 @@ on:
       - BACKERS.md
       - mkdocs.yml
       - .github/workflows/deploy-docs.yml
-  pull_request:
-    paths:
-      - docs/**
-      - README.md
-      - SKILL.md
-      - BACKERS.md
-      - mkdocs.yml
-      - .github/workflows/deploy-docs.yml
-
 # Minimal: gh-deploy pushes the built site to the gh-pages branch.
 permissions:
   contents: write
